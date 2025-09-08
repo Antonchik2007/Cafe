@@ -16,7 +16,10 @@ nav{
     position: sticky;
     top: 0;
     z-index: 1;
-    background-color: #ddcbb4;
+    background-color: #dfac6a;
+}
+img{
+    max-width: 100%;
 }
 .header-image{
     width: 100%
@@ -117,10 +120,46 @@ nav{
     justify-content: space-between;
     width: 60%;
     margin-top: 2rem;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+    padding: 2rem;
 }
 .location-map{
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 1.5rem;
+}
+.location-description{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.location-image{
+    max-width: 30rem;
+    margin-top: 2rem;
+}
+
+/*Footer*/
+footer{
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    margin-top: 2rem;
+    background-color: #dfac6a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.footer-container{
+    width: 60%;
+    gap: 2rem;
+}
+.footer-top{
+    display: flex;
+    justify-content: space-between;
+}
+.footer-bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
