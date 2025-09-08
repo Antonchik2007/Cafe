@@ -18,6 +18,9 @@ nav{
     z-index: 1;
     background-color: #dfac6a;
 }
+a{
+    text-decoration: none;
+}
 img{
     max-width: 100%;
 }
@@ -36,7 +39,7 @@ img{
 }
 
 .header-subtext{
-    font-style: 2rem;
+    font-size: 1.2rem;
 }
 .text{
     position: absolute;
