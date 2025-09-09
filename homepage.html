@@ -18,8 +18,10 @@
     <container class="main-container">
         <section class="home" id="home">
             <div class="text">
+                <div class="text-wrapper">
                     <h1 class="header-text">Welcome to Our Coffe Shop!</h1>
                     <p class="header-subtext">At our coffe shop, we value the brazillian coffe beans, coupled with the perfect temperature water to achieve the coffee that we all love.</p>
+                </div>         
             </div>
             
             <img src="https://www.aimers.co.uk/wp-content/uploads/2024/07/coffee-latte-set-with-various-topping-and-decor-2023-11-27-04-59-33-utc-scaled.jpg" alt="" class="header-image">
@@ -40,6 +42,8 @@
         </section>
         <section class="menu" id="menu">
             <h1>Menu</h1>
+
+            
             <div class="menu-items">
                 <div class="menu-item-card">
                     <img src="https://www.digitalassets.starbucks.eu/sites/starbucks-medialibrary/files/Iced-Matcha-Tea-Latte.jpeg" alt="" class="item-image">
@@ -83,9 +87,11 @@
                         </div>
                         <p class="item-description">Ingridients: milk, coffe, strawberries, cream</p>
                     </div>
+
                         
                 </div>
             </div>
+
         </section>
         <section class="location" id="location">
             <h1>Where to Find Us</h1>
@@ -112,20 +118,20 @@
         <section class="contact-us">
             <div class="contact-us-container">
                 <h1>Contact Us</h1>
-                <form action="">
+                <form action="" id="contact-us-form">
                     <label for="name">First and Last Name</label>
-                    <input type="text" id="name">
+                    <input type="text" id="name" placeholder="Enter your first and last name">
 
                     <label for="email">Email</label>
-                    <input type="text" id="email">
+                    <input type="text" id="email" placeholder="Enter your email adress">
 
                     <label for="phone">Phone Number</label>
-                    <input type="text" id="phone">
+                    <input type="text" id="phone" placeholder="Enter your phone number">
 
                     <label for="message">Message</label>
-                    <textarea name="" id="message"></textarea>
+                    <textarea name="" id="message" placeholder="Enter your message"></textarea>
 
-                    <input type="submit" name="" id="submit">
+                    <button class="submit" id="submit-btn">Submit</button>
                 </form>
             </div>   
         </section>

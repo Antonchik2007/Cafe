@@ -12,3 +12,13 @@ window.addEventListener("scroll", () => {
     }
     prevScroll = currentScroll
 })
+
+const contact_us_form = document.getElementById("contact-us-form")
+submit_button = document.getElementById("submit-btn")
+
+contact_us_form.addEventListener("submit", (e) => {
+    e.preventDefault()
+    submit_button.classList.add("success")
+    submit_button.innerHTML = "Thank You!"
+    submit_button.disabled = true   
+})
