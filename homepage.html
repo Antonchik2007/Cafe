@@ -7,7 +7,7 @@
     <title>Cafe Shop</title>
 </head>
 <body>
-    <nav>
+    <nav id="navbar">
         <div class="navbar-inner">
             <a class="navbar-button" href="#home">Home</a>
             <a class="navbar-button" href="#about">About</a>
@@ -40,7 +40,6 @@
         </section>
         <section class="menu" id="menu">
             <h1>Menu</h1>
-            <h2>Signature Coffe Drinks</h2>
             <div class="menu-items">
                 <div class="menu-item-card">
                     <img src="https://www.digitalassets.starbucks.eu/sites/starbucks-medialibrary/files/Iced-Matcha-Tea-Latte.jpeg" alt="" class="item-image">
@@ -60,7 +59,7 @@
                             <h2 class="item-name">Capucinno</h2>
                             <h2 class="item-price">$3.45</h2>
                         </div>
-                        <p class="item-description">Ingridients: black roasted coffee, matcha powder, milk</p>
+                        <p class="item-description">Ingridients: black roasted coffee, milk</p>
                     </div>
                         
                 </div>
@@ -71,7 +70,7 @@
                             <h2 class="item-name">Americano</h2>
                             <h2 class="item-price">$2.85</h2>
                         </div>
-                        <p class="item-description">Ingridients: black roasted coffee, matcha powder, milk</p>
+                        <p class="item-description">Ingridients: black roasted coffee, water</p>
                     </div>
                         
                 </div>
@@ -82,7 +81,7 @@
                             <h2 class="item-name">Pink Drink</h2>
                             <h2 class="item-price">$8.95</h2>
                         </div>
-                        <p class="item-description">Ingridients: black roasted coffee, matcha powder, milk</p>
+                        <p class="item-description">Ingridients: milk, coffe, strawberries, cream</p>
                     </div>
                         
                 </div>
@@ -110,6 +109,26 @@
                 </div>
             </div>
         </section>
+        <section class="contact-us">
+            <div class="contact-us-container">
+                <h1>Contact Us</h1>
+                <form action="">
+                    <label for="name">First and Last Name</label>
+                    <input type="text" id="name">
+
+                    <label for="email">Email</label>
+                    <input type="text" id="email">
+
+                    <label for="phone">Phone Number</label>
+                    <input type="text" id="phone">
+
+                    <label for="message">Message</label>
+                    <textarea name="" id="message"></textarea>
+
+                    <input type="submit" name="" id="submit">
+                </form>
+            </div>   
+        </section>
         <footer>
             <div class="footer-container">
                 <div class="footer-top">    
@@ -117,11 +136,12 @@
                     <p>213W Lake St</p>
                 </div>
                 <div class="footer-bottom">
-                    <p>C 2025 All Rights Reserved</p>
+                    <p>© 2025 All Rights Reserved</p>
                     <p>773-521-234</p>
                 </div>        
             </div>   
         </footer>
     </container>
+    <script src="homepage.js"></script> 
 </body>
 </html>
